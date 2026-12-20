@@ -346,6 +346,3 @@ The project fulfills the core objectives of the VirtualWorks Full Stack Developm
   ✨ <b>QuickNote – Your thoughts, always within reach.</b> ✨
 </p>
 
-<p align="center">
-  <a href="https://quicknoteapp-7mi2.onrender.com">🚀 Visit QuickNote Live Application</a>
-</p>
