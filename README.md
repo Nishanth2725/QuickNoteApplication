@@ -11,7 +11,7 @@ QuickNote allows users to write, save, view, search, edit, and delete personal n
 ## 🌐 Live Application
 
 <p align="center">
-  <a href="https://quicknoteapp-7mi2.onrender.com">
+  <a href="https://quicknoteapplication.onrender.com">
     <img src="https://img.shields.io/badge/🚀_EXPLORE_QUICKNOTE-Live_Demo-6C4CE8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore QuickNote Live Demo"/>
   </a>
 </p>
